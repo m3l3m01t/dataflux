@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>DataFlux.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Akka" Version="1.5.32" />
+    <PackageReference Include="Akka.Cluster" Version="1.5.32" />
+    <PackageReference Include="Akka.Cluster.Tools" Version="1.5.32" />
+    <PackageReference Include="Akka.Hosting" Version="1.5.32" />
+    <PackageReference Include="Akka.Persistence" Version="1.5.32" />
+    <PackageReference Include="Akka.Persistence.Redis" Version="1.5.30" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FluxCore\FluxCore.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,71 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PublishAot>true</PublishAot>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Services\IMyService.cs" />
+    <Compile Remove="Services\MyServiceImpl.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="akka-local.conf" />
+    <None Remove="akka-prod.conf" />
+    <None Remove="akka.conf" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="akka-local.conf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="akka-prod.conf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="akka.conf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Akka" Version="1.5.32" />
+    <PackageReference Include="Akka.Cluster" Version="1.5.32" />
+    <PackageReference Include="Akka.Cluster.Sharding" Version="1.5.32" />
+    <PackageReference Include="Akka.DependencyInjection" Version="1.5.32" />
+    <PackageReference Include="Akka.Discovery" Version="1.5.32" />
+    <PackageReference Include="Akka.Hosting" Version="1.5.32" />
+    <PackageReference Include="Akka.Logger.Serilog" Version="1.5.25" />
+    <PackageReference Include="Akka.Management" Version="1.5.31" />
+    <PackageReference Include="Akka.Remote" Version="1.5.32" />
+    <PackageReference Include="Akka.Streams" Version="1.5.32" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="9.0.0" />
+    <PackageReference Include="Mono.Options" Version="6.12.0.148" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ActorStore\ActorStore.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Models\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Services\IMyService.cs" />
+    <None Include="Services\MyServiceImpl.cs" />
+  </ItemGroup>
+
+</Project>

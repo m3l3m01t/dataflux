@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "DataFlux": {
+      "commandName": "Project",
+      "commandLineArgs": "-p -c akka.conf"
+    }
+  }
+}

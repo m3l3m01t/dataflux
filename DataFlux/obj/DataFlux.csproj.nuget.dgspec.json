@@ -1,0 +1,319 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Sources\\repo\\DataFlux\\DataFlux\\DataFlux.csproj": {}
+  },
+  "projects": {
+    "D:\\Sources\\repo\\DataFlux\\ActorStore\\ActorStore.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Sources\\repo\\DataFlux\\ActorStore\\ActorStore.csproj",
+        "projectName": "ActorStore",
+        "projectPath": "D:\\Sources\\repo\\DataFlux\\ActorStore\\ActorStore.csproj",
+        "packagesPath": "C:\\Users\\shenj\\.nuget\\packages\\",
+        "outputPath": "D:\\Sources\\repo\\DataFlux\\ActorStore\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\shenj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.cdn.azure.cn/v3/index.json": {},
+          "https://www.myget.org/F/prism/api/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Sources\\repo\\DataFlux\\FluxCore\\FluxCore.csproj": {
+                "projectPath": "D:\\Sources\\repo\\DataFlux\\FluxCore\\FluxCore.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Akka": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Cluster": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Cluster.Tools": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Hosting": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Persistence": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Persistence.Redis": {
+              "target": "Package",
+              "version": "[1.5.30, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.205/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Sources\\repo\\DataFlux\\DataFlux\\DataFlux.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Sources\\repo\\DataFlux\\DataFlux\\DataFlux.csproj",
+        "projectName": "DataFlux",
+        "projectPath": "D:\\Sources\\repo\\DataFlux\\DataFlux\\DataFlux.csproj",
+        "packagesPath": "C:\\Users\\shenj\\.nuget\\packages\\",
+        "outputPath": "D:\\Sources\\repo\\DataFlux\\DataFlux\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\shenj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.cdn.azure.cn/v3/index.json": {},
+          "https://www.myget.org/F/prism/api/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Sources\\repo\\DataFlux\\ActorStore\\ActorStore.csproj": {
+                "projectPath": "D:\\Sources\\repo\\DataFlux\\ActorStore\\ActorStore.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Akka": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Cluster": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Cluster.Sharding": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.DependencyInjection": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Discovery": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Hosting": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Logger.Serilog": {
+              "target": "Package",
+              "version": "[1.5.25, )"
+            },
+            "Akka.Management": {
+              "target": "Package",
+              "version": "[1.5.31, )"
+            },
+            "Akka.Remote": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Akka.Streams": {
+              "target": "Package",
+              "version": "[1.5.32, )"
+            },
+            "Microsoft.DotNet.ILCompiler": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.5, )",
+              "autoReferenced": true
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.5, )",
+              "autoReferenced": true
+            },
+            "Mono.Options": {
+              "target": "Package",
+              "version": "[6.12.0.148, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "runtime.win-x64.Microsoft.DotNet.ILCompiler",
+              "version": "[8.0.5, 8.0.5]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.205/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Sources\\repo\\DataFlux\\FluxCore\\FluxCore.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Sources\\repo\\DataFlux\\FluxCore\\FluxCore.csproj",
+        "projectName": "FluxCore",
+        "projectPath": "D:\\Sources\\repo\\DataFlux\\FluxCore\\FluxCore.csproj",
+        "packagesPath": "C:\\Users\\shenj\\.nuget\\packages\\",
+        "outputPath": "D:\\Sources\\repo\\DataFlux\\FluxCore\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\shenj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.cdn.azure.cn/v3/index.json": {},
+          "https://www.myget.org/F/prism/api/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.205/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
